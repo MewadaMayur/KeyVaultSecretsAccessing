@@ -4,9 +4,10 @@ using Azure.Security.KeyVault.Secrets;
 
 string tenantId = "yourtenantid";
 string clientId = "yourclientid";
-string clientSecret = "youreclientSecret";
+string clientSecret = "YOUR_CLIENT_SECRET_HERE";
 
-string vaultUrl = "https://yourvault.vault.azure.net/";
+string vaultUrl = "yoururl";
+
 
 var credential = new ClientSecretCredential(tenantId,clientId,clientSecret);
 
